@@ -7,7 +7,9 @@
         <li>1.4</li>
         <li>1.5</li>
         <li>1.6</li>
-    `n        <li>1.7</li>`n    </supportedVersions>
+    
+        <li>1.7</li>
+    </supportedVersions>
     <packageId>feldoh.devilfruit</packageId>
     <description>Genepack reflavour, making them look and be named like devil fruits.</description>
 
@@ -40,4 +42,5 @@
         <li>ddjy.medievalgeneassembler</li>
     </loadAfter>
 </ModMetaData>
+
 
